@@ -1,0 +1,51 @@
+date,transaction_id,account_code,account_name,debit,credit,description,auditor_id
+2026-01-04 02:15:00,TXN-1000,4000,Revenue,6234.0,0.0,Payment for invoice 97498,AUD-002
+2026-01-04 02:15:00,TXN-1000,5000,Operating Expenses,0.0,6234.0,Payment for invoice 97498,AUD-002
+2026-03-29 13:35:00,TXN-1001,3000,Retained Earnings,11611.0,0.0,Payment for invoice 10769,AUD-003
+2026-03-29 13:35:00,TXN-1001,2000,Accounts Payable,0.0,11611.0,Payment for invoice 10769,AUD-003
+2026-03-29 14:01:00,TXN-1002,1010,Cash,5811.0,0.0,Payment for invoice 95305,AUD-001
+2026-03-29 14:01:00,TXN-1002,2000,Accounts Payable,0.0,5811.0,Payment for invoice 95305,AUD-001
+2026-01-22 17:48:00,TXN-1003,1200,Accounts Receivable,9166.0,0.0,Payment for invoice 12747,AUD-003
+2026-01-22 17:48:00,TXN-1003,2000,Accounts Payable,0.0,9166.0,Payment for invoice 12747,AUD-003
+2026-03-21 11:43:00,TXN-1004,4000,Revenue,8234.0,0.0,Payment for invoice 13890,AUD-001
+2026-03-21 11:43:00,TXN-1004,3000,Retained Earnings,0.0,8234.0,Payment for invoice 13890,AUD-001
+2026-01-07 13:08:00,TXN-1005,5000,Operating Expenses,5893.0,0.0,Payment for invoice 53001,AUD-001
+2026-01-07 13:08:00,TXN-1005,1200,Accounts Receivable,0.0,5893.0,Payment for invoice 53001,AUD-001
+2026-01-09 13:01:00,TXN-1006,5000,Operating Expenses,10055.0,0.0,Payment for invoice 27159,AUD-003
+2026-01-09 13:01:00,TXN-1006,2000,Accounts Payable,0.0,10055.0,Payment for invoice 27159,AUD-003
+2026-02-16 11:13:00,TXN-1007,5000,Operating Expenses,3652.0,0.0,Payment for invoice 76557,AUD-002
+2026-02-16 11:13:00,TXN-1007,1200,Accounts Receivable,0.0,3652.0,Payment for invoice 76557,AUD-002
+2026-01-06 14:41:00,TXN-1008,2000,Accounts Payable,4343.0,0.0,Payment for invoice 82409,AUD-002
+2026-01-06 14:41:00,TXN-1008,1200,Accounts Receivable,0.0,4343.0,Payment for invoice 82409,AUD-002
+2026-02-13 10:09:00,TXN-1009,3000,Retained Earnings,10673.0,0.0,Payment for invoice 11016,AUD-002
+2026-02-13 10:09:00,TXN-1009,5000,Operating Expenses,0.0,10673.0,Payment for invoice 11016,AUD-002
+2026-03-03 16:20:00,TXN-1010,1200,Accounts Receivable,7363.0,0.0,Payment for invoice 96807,AUD-001
+2026-03-03 16:20:00,TXN-1010,3000,Retained Earnings,0.0,7363.0,Payment for invoice 96807,AUD-001
+2026-01-26 17:59:00,TXN-1011,1010,Cash,6831.0,0.0,Payment for invoice 61214,AUD-001
+2026-01-26 17:59:00,TXN-1011,3000,Retained Earnings,0.0,6831.0,Payment for invoice 61214,AUD-001
+2026-02-14 09:24:00,TXN-1012,1010,Cash,8506.0,0.0,Payment for invoice 12695,AUD-001
+2026-02-14 09:24:00,TXN-1012,2000,Accounts Payable,0.0,8506.0,Payment for invoice 12695,AUD-001
+2026-03-29 11:16:00,TXN-1013,4000,Revenue,891.0,0.0,Payment for invoice 22666,AUD-003
+2026-03-29 11:16:00,TXN-1013,1010,Cash,0.0,891.0,Payment for invoice 22666,AUD-003
+2026-01-05 15:57:00,TXN-1014,1010,Cash,6684.0,0.0,Payment for invoice 62256,AUD-003
+2026-01-05 15:57:00,TXN-1014,2000,Accounts Payable,0.0,6684.0,Payment for invoice 62256,AUD-003
+2026-02-17 15:22:00,TXN-1015,4000,Revenue,12337.0,0.0,Payment for invoice 73335,AUD-001
+2026-02-17 15:22:00,TXN-1015,2000,Accounts Payable,0.0,12337.0,Payment for invoice 73335,AUD-001
+2026-03-27 11:00:00,TXN-1016,4000,Revenue,8610.0,0.0,Payment for invoice 92948,AUD-002
+2026-03-27 11:00:00,TXN-1016,1010,Cash,0.0,8610.0,Payment for invoice 92948,AUD-002
+2026-03-31 15:13:00,TXN-1017,1010,Cash,9562.0,0.0,Payment for invoice 33419,AUD-003
+2026-03-31 15:13:00,TXN-1017,4000,Revenue,0.0,9562.0,Payment for invoice 33419,AUD-003
+2026-03-18 10:00:00,TXN-1018,5000,Operating Expenses,10000.0,0.0,Special project year-end funding,AUD-003
+2026-03-18 10:00:00,TXN-1018,1010,Cash,0.0,10000.0,Special project year-end funding,AUD-003
+2026-03-04 10:00:00,TXN-1019,5000,Operating Expenses,50000.0,0.0,Special project year-end funding,AUD-003
+2026-03-04 10:00:00,TXN-1019,1010,Cash,0.0,50000.0,Special project year-end funding,AUD-003
+2026-02-21 10:00:00,TXN-1020,5000,Operating Expenses,100000.0,0.0,Special project year-end funding,AUD-001
+2026-02-21 10:00:00,TXN-1020,1010,Cash,0.0,100000.0,Special project year-end funding,AUD-001
+2026-01-16 14:15:00,TXN-DUP-888,1200,Accounts Receivable,4500.0,0.0,Duplicate transaction entry A-0,AUD-002
+2026-01-16 14:15:00,TXN-DUP-888,4000,Revenue,0.0,4500.0,Duplicate transaction entry B-0,AUD-002
+2026-02-15 14:15:00,TXN-DUP-888,1200,Accounts Receivable,5000.0,0.0,Duplicate transaction entry A-1,AUD-002
+2026-02-15 14:15:00,TXN-DUP-888,4000,Revenue,0.0,5000.0,Duplicate transaction entry B-1,AUD-002
+2026-01-04 11:30:00,TXN-1021,1010,Cash,1250.0,0.0,,AUD-003
+2026-01-04 11:30:00,TXN-1021,1200,Accounts Receivable,0.0,1250.0,,AUD-003
+2026-01-23 11:30:00,TXN-1022,1010,Cash,1250.0,0.0,,AUD-003
+2026-01-23 11:30:00,TXN-1022,1200,Accounts Receivable,0.0,1200.0,,AUD-003
